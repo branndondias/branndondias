@@ -1,7 +1,5 @@
 # ====== Hello, World! ========
 
-Curious by nature, always exploring how things work and driven by the challenge of understanding and building great applications.
-
 ### 🛠️ Technologies & Tools
 
 
